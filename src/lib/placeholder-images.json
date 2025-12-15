@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "sun",
+      "description": "Texture of the Sun",
+      "imageUrl": "https://images.unsplash.com/photo-1667226626608-e773d5797999?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdW4lMjB0ZXh0dXJlfGVufDB8fHx8MTc2NTc5NzY4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sun texture"
+    },
+    {
+      "id": "mercury",
+      "description": "Texture of Mercury",
+      "imageUrl": "https://images.unsplash.com/photo-1701486485389-eb40a8535c8a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwbGFuZXQlMjB0ZXh0dXJlfGVufDB8fHx8MTc2NTc5NzY4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "planet texture"
+    },
+    {
+      "id": "venus",
+      "description": "Texture of Venus",
+      "imageUrl": "https://images.unsplash.com/photo-1701486485364-edaa591075ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwbGFuZXQlMjB0ZXh0dXJlfGVufDB8fHx8MTc2NTc5NzY4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "planet texture"
+    },
+    {
+      "id": "earth",
+      "description": "Texture of Earth",
+      "imageUrl": "https://images.unsplash.com/photo-1578403881967-084f9885be74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxlYXJ0aCUyMG1hcHxlbnwwfHx8fDE3NjU3NTU4MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "earth map"
+    },
+    {
+      "id": "moon",
+      "description": "Texture of the Moon",
+      "imageUrl": "https://images.unsplash.com/photo-1447433589675-4aaa569f3e05?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtb29uJTIwdGV4dHVyZXxlbnwwfHx8fDE3NjU3OTc2ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "moon texture"
+    },
+    {
+      "id": "mars",
+      "description": "Texture of Mars",
+      "imageUrl": "https://images.unsplash.com/photo-1654149222667-56d487396f09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYXJzJTIwdGV4dHVyZXxlbnwwfHx8fDE3NjU3OTc2ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mars texture"
+    },
+    {
+      "id": "jupiter",
+      "description": "Texture of Jupiter",
+      "imageUrl": "https://images.unsplash.com/photo-1701486485362-2590bbfc7e00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxqdXBpdGVyJTIwdGV4dHVyZXxlbnwwfHx8fDE3NjU3OTc2ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jupiter texture"
+    },
+    {
+      "id": "saturn",
+      "description": "Texture of Saturn",
+      "imageUrl": "https://images.unsplash.com/photo-1639548206755-b20081a7cadc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzYXR1cm4lMjB0ZXh0dXJlfGVufDB8fHx8MTc2NTc5NzY4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "saturn texture"
+    },
+    {
+      "id": "saturn-ring",
+      "description": "Texture of Saturn's rings",
+      "imageUrl": "https://images.unsplash.com/photo-1549840161-ceff51dabb2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxnYWxheHklMjB0ZXh0dXJlfGVufDB8fHx8MTc2NTc5NzY4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "galaxy texture"
+    },
+    {
+      "id": "uranus",
+      "description": "Texture of Uranus",
+      "imageUrl": "https://images.unsplash.com/photo-1586809774586-7be6449e517a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwbGFuZXQlMjB0ZXh0dXJlfGVufDB8fHx8MTc2NTc5NzY4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "planet texture"
+    },
+    {
+      "id": "neptune",
+      "description": "Texture of Neptune",
+      "imageUrl": "https://images.unsplash.com/photo-1590388143860-6594f1fbc1f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwbGFuZXQlMjB0ZXh0dXJlfGVufDB8fHx8MTc2NTc5NzY4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "planet texture"
+    },
+    {
+      "id": "starfield",
+      "description": "Starfield background",
+      "imageUrl": "https://images.unsplash.com/photo-1628498188873-579210ce622e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdGFycnklMjBza3l8ZW58MHx8fHwxNzY1NzA3MTQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "starry sky"
+    }
+  ]
 }
